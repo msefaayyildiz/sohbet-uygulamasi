@@ -1,12 +1,12 @@
 # Sohbet Uygulaması
 
-> **Geliştirme aşamasında.** Uygulama henüz yayında değil; özellikler ve arayüz değişebilir. Adı da geçicidir. Bu sayfa yalnızca tanıtım içindir, kaynak kodu paylaşılmıyor.
+> **Geliştirme aşamasında.** Uygulama henüz yayında değil; özellikler ve arayüz değişebilir. Bu sayfa yalnızca tanıtım içindir.
 
 Discord benzeri masaüstü sohbet uygulaması: sunucular, yazı ve ses kanalları, özel mesaj ve arama, kamera, ekran paylaşımı.
 
 ## Görseller
 
-Görseller çalışan uygulamadan, iki istemci aynı odaya bağlıyken alındı. Hesaplar örnektir; kamera yerine test videosu kullanıldı.
+Görseller uygulamanın içinden, iki istemci aynı odaya bağlıyken alındı. Hesaplar örnektir; kamera yerine test videosu kullanıldı.
 
 ### Ekran paylaşımı
 
